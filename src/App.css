@@ -1,0 +1,31 @@
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, rgba(255, 248, 216, 0.55), transparent 38%),
+    linear-gradient(180deg, #93c9ff 0%, #cae7ff 24%, #f5f7df 54%, #f7d9cf 100%);
+}
+
+.canvas-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.unsupported {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  text-align: center;
+  color: #28435c;
+  background: linear-gradient(180deg, #b8dcff 0%, #f6edd7 100%);
+}
+
+.unsupported p {
+  max-width: 22rem;
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
